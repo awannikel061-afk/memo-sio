@@ -7,7 +7,7 @@ Ce mémo aide les **nouveaux étudiants**, il a été rédigé en *première ann
 
 - [Linux](Linux.md)
 - [PHP](php.md)
-- [SQL]
+- [SQL](sql.md)
 
 # pour aller plus loin
 [php.net](https://www.php.net/.)
