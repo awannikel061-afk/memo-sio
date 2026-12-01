@@ -6,11 +6,9 @@
 3.exécuter le script
 
 ## le code
-<?php
+```<?php
 $prenom = "Alex";
 echo "Bonjour" . $prenom
->Une phrase citée
+```
 
-'''bash
-ls -l
-'''
+
